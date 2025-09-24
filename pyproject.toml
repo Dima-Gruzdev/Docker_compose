@@ -14,7 +14,9 @@ dependencies = [
     "psycopg2-binary (>=2.9.10,<3.0.0)",
     "redis (>=6.4.0,<7.0.0)",
     "celery (>=5.5.3,<6.0.0)",
-    "python-dotenv (>=1.1.1,<2.0.0)"
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "eventlet (>=0.40.3,<0.41.0)",
+    "stripe (>=12.5.1,<13.0.0)"
 ]
 
 
